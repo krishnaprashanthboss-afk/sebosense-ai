@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEBOSENSE AI — Judges’ Quick Project Overview</title>
+  <meta name="description" content="SEBOSENSE AI: A Simple Skin Swab. A Smarter Tomorrow. Judges’ Quick Project Overview — CBSE Regional Level Science Exhibition." />
+  <style>
+    :root {
+      --navy: #0f2b4c;
+      --blue: #1d5fa7;
+      --blue-soft: #e8f2ff;
+      --blue-border: #b8d4f5;
+      --amber-soft: #fff1d6;
+      --amber-border: #f0c26b;
+      --amber-text: #6e4500;
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --text: #1c2735;
+      --muted: #526277;
+      --line: #dfe7f1;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 20px 16px 40px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 28px rgba(15, 43, 76, 0.08);
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, #0d2747 0%, #174982 65%, #1f64ad 100%);
+      color: #ffffff;
+      padding: 28px 24px 24px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    header.hero h1 {
+      font-size: clamp(28px, 6vw, 38px);
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+
+    .tagline {
+      font-size: clamp(16px, 3.6vw, 19px);
+      font-weight: 500;
+      color: #d8ebff;
+      margin-bottom: 14px;
+    }
+
+    .subtitle {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.85);
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    main {
+      padding: 24px 22px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .callout {
+      border-radius: 12px;
+      padding: 15px 17px;
+      font-size: 15px;
+      line-height: 1.58;
+    }
+
+    .callout-idea {
+      background: var(--blue-soft);
+      border: 1px solid var(--blue-border);
+      border-left: 5px solid var(--blue);
+      color: #133154;
+    }
+
+    .callout-limit {
+      background: var(--amber-soft);
+      border: 1px solid var(--amber-border);
+      border-left: 5px solid #d4890b;
+      color: var(--amber-text);
+    }
+
+    .callout strong.label {
+      font-weight: 800;
+      letter-spacing: 0.03em;
+    }
+
+    section h2 {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 8px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--blue-soft);
+    }
+
+    section p {
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    .steps {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    .step {
+      display: grid;
+      grid-template-columns: 34px 1fr;
+      gap: 12px;
+      align-items: start;
+      background: #f8fbff;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 11px 13px;
+    }
+
+    .step-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--navy);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .step-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 2px;
+    }
+
+    .step-desc {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.48;
+    }
+
+    .disciplines {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .chip {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--blue);
+      background: #ffffff;
+      border: 1px solid var(--blue-border);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    footer {
+      background: #f7f9fc;
+      border-top: 1px solid var(--line);
+      padding: 16px 22px;
+      text-align: center;
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    footer .presenters {
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    @media (min-width: 640px) {
+      .page {
+        padding: 32px 20px 48px;
+      }
+
+      header.hero {
+        padding: 36px 32px 28px;
+      }
+
+      main {
+        padding: 28px 32px 30px;
+        gap: 24px;
+      }
+
+      .step {
+        grid-template-columns: 36px 210px 1fr;
+        align-items: center;
+      }
+
+      .step-title {
+        margin-bottom: 0;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .page {
+        max-width: none;
+        padding: 0;
+      }
+      .card {
+        border: none;
+        box-shadow: none;
+        border-radius: 0;
+      }
+      header.hero {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .callout, .step-num, .step {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <article class="card">
+      <header class="hero">
+        <span class="eyebrow">CBSE Regional Level Science Exhibition</span>
+        <h1>SEBOSENSE AI</h1>
+        <p class="tagline">A Simple Skin Swab. A Smarter Tomorrow.</p>
+        <p class="subtitle">Judges’ Quick Project Overview &nbsp;|&nbsp; Health, Hygiene &amp; Sanitation</p>
+      </header>
+
+      <main>
+        <div class="callout callout-idea">
+          <strong class="label">THE IDEA &nbsp;|&nbsp;</strong>
+          SEBOSENSE AI is a research-inspired educational prototype exploring how chemical patterns associated with skin sebum might be studied using VOC sensors and AI-based pattern analysis. It connects biology, chemistry, electronics and computing.
+          <div class="disciplines" aria-label="Disciplines connected">
+            <span class="chip">Biology</span>
+            <span class="chip">Chemistry</span>
+            <span class="chip">Electronics</span>
+            <span class="chip">Computing</span>
+          </div>
+        </div>
+
+        <section>
+          <h2>Why This Research Area?</h2>
+          <p>
+            Parkinson’s disease is a progressive neurological disorder associated with the loss of dopamine-producing neurons, especially in the substantia nigra. Sebum is the skin’s natural oil and contains a mixture of chemical compounds, including volatile organic compounds (VOCs). Researchers are investigating whether sebum chemical signatures may be associated with Parkinson’s.
+          </p>
+        </section>
+
+        <section>
+          <h2>How Our Prototype Works</h2>
+          <ol class="steps">
+            <li class="step">
+              <div class="step-num">1</div>
+              <div class="step-title">Sample chamber</div>
+              <div class="step-desc">Holds a prepared simulated demonstration input.</div>
+            </li>
+            <li class="step">
+              <div class="step-num">2</div>
+              <div class="step-title">VOC sensor array</div>
+              <div class="step-desc">Responds to the input and produces electrical readings.</div>
+            </li>
+            <li class="step">
+              <div class="step-num">3</div>
+              <div class="step-title">Microcontroller</div>
+              <div class="step-desc">Collects sensor signals and transfers data where connected/configured.</div>
+            </li>
+            <li class="step">
+              <div class="step-num">4</div>
+              <div class="step-title">Software and pattern analysis</div>
+              <div class="step-desc">Organises readings and demonstrates how patterns may be analysed.</div>
+            </li>
+            <li class="step">
+              <div class="step-num">5</div>
+              <div class="step-title">LCD display</div>
+              <div class="step-desc">Shows prompts and readings during the device demonstration.</div>
+            </li>
+          </ol>
+        </section>
+
+        <section>
+          <h2>What Is the Scientific / Technical Innovation?</h2>
+          <p>
+            The project combines a sample chamber, multiple gas/VOC sensor channels, a microcontroller, an LCD interface and a proposed Python-based pattern-analysis workflow. It demonstrates the basic journey from a prepared input to sensor readings and data interpretation.
+          </p>
+        </section>
+
+        <section>
+          <h2>What the Model Demonstrates</h2>
+          <p>
+            During the exhibition demonstration, the prepared input is placed in the chamber. The device runs its sensing sequence and the LCD displays system prompts and numerical readings. These are demonstration readings from simulated inputs—not a Parkinson’s diagnosis, clinical result or validated risk score.
+          </p>
+        </section>
+
+        <section>
+          <h2>Social Value and Future Scope</h2>
+          <p>
+            The project introduces a possible future research direction for non-invasive chemical sensing. Further work would require controlled testing, more selective sensors, larger ethically collected and clinically labelled datasets, independent AI evaluation and clinical validation before any medical application could be considered.
+          </p>
+        </section>
+
+        <div class="callout callout-limit">
+          <strong class="label">IMPORTANT LIMITATIONS &nbsp;|&nbsp;</strong>
+          This is an educational prototype using prepared simulated inputs. It does not test human skin, diagnose Parkinson’s disease, or estimate an individual’s medical risk. It is not clinically validated and is not a medical device.
+        </div>
+      </main>
+
+      <footer>
+        <div class="presenters">Presented by: Tenisa Sri &amp; Akshara Mohapatra &nbsp;|&nbsp; Grade 9B</div>
+        <div>Akshara Vaagdevi International School, Secunderabad &nbsp;|&nbsp; Health, Hygiene &amp; Sanitation</div>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>
